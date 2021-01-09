@@ -53,4 +53,8 @@ func main() {
 }
 ```
 
-workpress blog 와 github 은 markdown 문법이 거의 같은데 confluence wiki 는 인용 depth 등에서 약간 다른 듯...
+*workpress blog 와 github 은 markdown 문법이 거의 같은데 confluence wiki 는 인용 depth 등에서 약간 다른 듯... *
+
+[Internet Link](http://cloudrain21.com/wordpress/wp-content/uploads/2020/12/golang-data-stream-1.png:// "Internet Link")
+
+![Image Link](http://cloudrain21.com/wordpress/wp-content/uploads/2020/12/golang-data-stream-1.png)
